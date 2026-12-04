@@ -7,6 +7,7 @@ Single-loadstring multi-game Roblox script hub.
 - `loader.lua` - Auto-detects `game.PlaceId` or `game.GameId` and runs the matching script.
 - `games/southwest_florida.lua` - Southwest Florida (Revamp) script (`PlaceId: 5104202731`).
 - `games/snipe_for_animals.lua` - Snipe For Animals script (`PlaceId: 134649509355224`, `GameId: 10776692342`).
+- `games/mojave_valley.lua` - Mojave Valley script (`PlaceId: 94539932414164`, `GameId: 8618660961`).
 
 ## Quick Setup
 
