@@ -8,6 +8,8 @@ Single-loadstring multi-game Roblox script hub.
 - `games/southwest_florida.lua` - Southwest Florida (Revamp) script (`PlaceId: 5104202731`).
 - `games/snipe_for_animals.lua` - Snipe For Animals script (`PlaceId: 134649509355224`, `GameId: 10776692342`).
 - `games/mojave_valley.lua` - Mojave Valley script (`PlaceId: 94539932414164`, `GameId: 8618660961`).
+- `games/throw_an_egg.lua` - Throw An Egg Into Space script (`PlaceId: 128516664027669`, `GameId: 10775691788`).
+- `games/driving_empire.lua` - Driving Empire script (`PlaceId: 3351674303`, `GameId: 1202096104`).
 
 ## Quick Setup
 
