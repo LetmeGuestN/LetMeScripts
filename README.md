@@ -10,6 +10,7 @@ Single-loadstring multi-game Roblox script hub.
 - `games/mojave_valley.lua` - Mojave Valley script (`PlaceId: 94539932414164`, `GameId: 8618660961`).
 - `games/throw_an_egg.lua` - Throw An Egg Into Space script (`PlaceId: 128516664027669`, `GameId: 10775691788`).
 - `games/driving_empire.lua` - Driving Empire script (`PlaceId: 3351674303`, `GameId: 1202096104`).
+- `games/anime_pixel_legends.lua` - Anime Pixel Legends script (`PlaceId: 127888232241302`, `GameId: 10774764208`).
 
 ## Quick Setup
 
